@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# Local runtime data (never commit sensitive documents or vectors)
+data/
+uploads/
+*.db
+*.sqlite3
+
+# Local configuration
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+*.log
